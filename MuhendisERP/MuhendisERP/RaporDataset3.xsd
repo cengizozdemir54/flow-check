@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="RaporDataset3" targetNamespace="http://tempuri.org/RaporDataset3.xsd" xmlns:mstns="http://tempuri.org/RaporDataset3.xsd" xmlns="http://tempuri.org/RaporDataset3.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="RaporDataset3" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="RaporDataset3" msprop:Generator_UserDSName="RaporDataset3">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Ekstre_T" msprop:Generator_TableClassName="Ekstre_TDataTable" msprop:Generator_TableVarName="tableEkstre_T" msprop:Generator_TablePropName="Ekstre_T" msprop:Generator_RowDeletingName="Ekstre_TRowDeleting" msprop:Generator_RowChangingName="Ekstre_TRowChanging" msprop:Generator_RowEvHandlerName="Ekstre_TRowChangeEventHandler" msprop:Generator_RowDeletedName="Ekstre_TRowDeleted" msprop:Generator_UserTableName="Ekstre_T" msprop:Generator_RowChangedName="Ekstre_TRowChanged" msprop:Generator_RowEvArgName="Ekstre_TRowChangeEvent" msprop:Generator_RowClassName="Ekstre_TRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TARIH" msprop:Generator_ColumnVarNameInTable="columnTARIH" msprop:Generator_ColumnPropNameInRow="TARIH" msprop:Generator_ColumnPropNameInTable="TARIHColumn" msprop:Generator_UserColumnName="TARIH" type="xs:string" minOccurs="0" />
+              <xs:element name="HESAP" msprop:Generator_ColumnVarNameInTable="columnHESAP" msprop:Generator_ColumnPropNameInRow="HESAP" msprop:Generator_ColumnPropNameInTable="HESAPColumn" msprop:Generator_UserColumnName="HESAP" type="xs:string" minOccurs="0" />
+              <xs:element name="TUTAR" msprop:Generator_ColumnVarNameInTable="columnTUTAR" msprop:Generator_ColumnPropNameInRow="TUTAR" msprop:Generator_ColumnPropNameInTable="TUTARColumn" msprop:Generator_UserColumnName="TUTAR" type="xs:string" minOccurs="0" />
+              <xs:element name="ACIKLAMA" msprop:Generator_ColumnVarNameInTable="columnACIKLAMA" msprop:Generator_ColumnPropNameInRow="ACIKLAMA" msprop:Generator_ColumnPropNameInTable="ACIKLAMAColumn" msprop:Generator_UserColumnName="ACIKLAMA" type="xs:string" minOccurs="0" />
+              <xs:element name="TANIM_TIP" msprop:Generator_ColumnVarNameInTable="columnTANIM_TIP" msprop:Generator_ColumnPropNameInRow="TANIM_TIP" msprop:Generator_ColumnPropNameInTable="TANIM_TIPColumn" msprop:Generator_UserColumnName="TANIM_TIP" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

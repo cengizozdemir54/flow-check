@@ -1,0 +1,14 @@
+## Visual Studio / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pfx
+*.bak
+publish/
+packages/
+*.exe
+*.dll
+*.pdb
+*.deploy

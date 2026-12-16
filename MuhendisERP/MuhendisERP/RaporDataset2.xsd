@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="RaporDataset2" targetNamespace="http://tempuri.org/RaporDataset2.xsd" xmlns:mstns="http://tempuri.org/RaporDataset2.xsd" xmlns="http://tempuri.org/RaporDataset2.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="RaporDataset2" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="RaporDataset2" msprop:Generator_UserDSName="RaporDataset2">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Tahsilat" msprop:Generator_TableClassName="TahsilatDataTable" msprop:Generator_TableVarName="tableTahsilat" msprop:Generator_TablePropName="Tahsilat" msprop:Generator_RowDeletingName="TahsilatRowDeleting" msprop:Generator_RowChangingName="TahsilatRowChanging" msprop:Generator_RowEvHandlerName="TahsilatRowChangeEventHandler" msprop:Generator_RowDeletedName="TahsilatRowDeleted" msprop:Generator_UserTableName="Tahsilat" msprop:Generator_RowChangedName="TahsilatRowChanged" msprop:Generator_RowEvArgName="TahsilatRowChangeEvent" msprop:Generator_RowClassName="TahsilatRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TARIH" msprop:Generator_ColumnVarNameInTable="columnTARIH" msprop:Generator_ColumnPropNameInRow="TARIH" msprop:Generator_ColumnPropNameInTable="TARIHColumn" msprop:Generator_UserColumnName="TARIH" type="xs:string" minOccurs="0" />
+              <xs:element name="NOTE" msprop:Generator_ColumnVarNameInTable="columnNOTE" msprop:Generator_ColumnPropNameInRow="NOTE" msprop:Generator_ColumnPropNameInTable="NOTEColumn" msprop:Generator_UserColumnName="NOTE" type="xs:string" minOccurs="0" />
+              <xs:element name="FIYAT" msprop:Generator_ColumnVarNameInTable="columnFIYAT" msprop:Generator_ColumnPropNameInRow="FIYAT" msprop:Generator_ColumnPropNameInTable="FIYATColumn" msprop:Generator_UserColumnName="FIYAT" type="xs:string" minOccurs="0" />
+              <xs:element name="ACIKLAMA" msprop:Generator_ColumnVarNameInTable="columnACIKLAMA" msprop:Generator_ColumnPropNameInRow="ACIKLAMA" msprop:Generator_ColumnPropNameInTable="ACIKLAMAColumn" msprop:Generator_UserColumnName="ACIKLAMA" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Gider" msprop:Generator_TableClassName="GiderDataTable" msprop:Generator_TableVarName="tableGider" msprop:Generator_TablePropName="Gider" msprop:Generator_RowDeletingName="GiderRowDeleting" msprop:Generator_RowChangingName="GiderRowChanging" msprop:Generator_RowEvHandlerName="GiderRowChangeEventHandler" msprop:Generator_RowDeletedName="GiderRowDeleted" msprop:Generator_UserTableName="Gider" msprop:Generator_RowChangedName="GiderRowChanged" msprop:Generator_RowEvArgName="GiderRowChangeEvent" msprop:Generator_RowClassName="GiderRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TARIH" msprop:Generator_ColumnVarNameInTable="columnTARIH" msprop:Generator_ColumnPropNameInRow="TARIH" msprop:Generator_ColumnPropNameInTable="TARIHColumn" msprop:Generator_UserColumnName="TARIH" type="xs:string" minOccurs="0" />
+              <xs:element name="NOTE" msprop:Generator_ColumnVarNameInTable="columnNOTE" msprop:Generator_ColumnPropNameInRow="NOTE" msprop:Generator_ColumnPropNameInTable="NOTEColumn" msprop:Generator_UserColumnName="NOTE" type="xs:string" minOccurs="0" />
+              <xs:element name="FIYAT" msprop:Generator_ColumnVarNameInTable="columnFIYAT" msprop:Generator_ColumnPropNameInRow="FIYAT" msprop:Generator_ColumnPropNameInTable="FIYATColumn" msprop:Generator_UserColumnName="FIYAT" type="xs:string" minOccurs="0" />
+              <xs:element name="ACIKLAMA" msprop:Generator_ColumnVarNameInTable="columnACIKLAMA" msprop:Generator_ColumnPropNameInRow="ACIKLAMA" msprop:Generator_ColumnPropNameInTable="ACIKLAMAColumn" msprop:Generator_UserColumnName="ACIKLAMA" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="IsAnlasma" msprop:Generator_TableClassName="IsAnlasmaDataTable" msprop:Generator_TableVarName="tableIsAnlasma" msprop:Generator_TablePropName="IsAnlasma" msprop:Generator_RowDeletingName="IsAnlasmaRowDeleting" msprop:Generator_RowChangingName="IsAnlasmaRowChanging" msprop:Generator_RowEvHandlerName="IsAnlasmaRowChangeEventHandler" msprop:Generator_RowDeletedName="IsAnlasmaRowDeleted" msprop:Generator_UserTableName="IsAnlasma" msprop:Generator_RowChangedName="IsAnlasmaRowChanged" msprop:Generator_RowEvArgName="IsAnlasmaRowChangeEvent" msprop:Generator_RowClassName="IsAnlasmaRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TARIH" msprop:Generator_ColumnVarNameInTable="columnTARIH" msprop:Generator_ColumnPropNameInRow="TARIH" msprop:Generator_ColumnPropNameInTable="TARIHColumn" msprop:Generator_UserColumnName="TARIH" type="xs:string" minOccurs="0" />
+              <xs:element name="HESAP" msprop:Generator_ColumnVarNameInTable="columnHESAP" msprop:Generator_ColumnPropNameInRow="HESAP" msprop:Generator_ColumnPropNameInTable="HESAPColumn" msprop:Generator_UserColumnName="HESAP" type="xs:string" minOccurs="0" />
+              <xs:element name="YETKILI" msprop:Generator_ColumnVarNameInTable="columnYETKILI" msprop:Generator_ColumnPropNameInRow="YETKILI" msprop:Generator_ColumnPropNameInTable="YETKILIColumn" msprop:Generator_UserColumnName="YETKILI" type="xs:string" minOccurs="0" />
+              <xs:element name="TELEFON" msprop:Generator_ColumnVarNameInTable="columnTELEFON" msprop:Generator_ColumnPropNameInRow="TELEFON" msprop:Generator_ColumnPropNameInTable="TELEFONColumn" msprop:Generator_UserColumnName="TELEFON" type="xs:string" minOccurs="0" />
+              <xs:element name="FIYAT" msprop:Generator_ColumnVarNameInTable="columnFIYAT" msprop:Generator_ColumnPropNameInRow="FIYAT" msprop:Generator_ColumnPropNameInTable="FIYATColumn" msprop:Generator_UserColumnName="FIYAT" type="xs:string" minOccurs="0" />
+              <xs:element name="ACIKLAMA" msprop:Generator_ColumnVarNameInTable="columnACIKLAMA" msprop:Generator_ColumnPropNameInRow="ACIKLAMA" msprop:Generator_ColumnPropNameInTable="ACIKLAMAColumn" msprop:Generator_UserColumnName="ACIKLAMA" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Soz_Isler" msprop:Generator_TableClassName="Soz_IslerDataTable" msprop:Generator_TableVarName="tableSoz_Isler" msprop:Generator_TablePropName="Soz_Isler" msprop:Generator_RowDeletingName="Soz_IslerRowDeleting" msprop:Generator_RowChangingName="Soz_IslerRowChanging" msprop:Generator_RowEvHandlerName="Soz_IslerRowChangeEventHandler" msprop:Generator_RowDeletedName="Soz_IslerRowDeleted" msprop:Generator_UserTableName="Soz_Isler" msprop:Generator_RowChangedName="Soz_IslerRowChanged" msprop:Generator_RowEvArgName="Soz_IslerRowChangeEvent" msprop:Generator_RowClassName="Soz_IslerRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TARIH" msprop:Generator_ColumnVarNameInTable="columnTARIH" msprop:Generator_ColumnPropNameInRow="TARIH" msprop:Generator_ColumnPropNameInTable="TARIHColumn" msprop:Generator_UserColumnName="TARIH" type="xs:string" minOccurs="0" />
+              <xs:element name="HESAP" msprop:Generator_ColumnVarNameInTable="columnHESAP" msprop:Generator_ColumnPropNameInRow="HESAP" msprop:Generator_ColumnPropNameInTable="HESAPColumn" msprop:Generator_UserColumnName="HESAP" type="xs:string" minOccurs="0" />
+              <xs:element name="YAPILANIS" msprop:Generator_ColumnVarNameInTable="columnYAPILANIS" msprop:Generator_ColumnPropNameInRow="YAPILANIS" msprop:Generator_ColumnPropNameInTable="YAPILANISColumn" msprop:Generator_UserColumnName="YAPILANIS" type="xs:string" minOccurs="0" />
+              <xs:element name="FIYAT" msprop:Generator_ColumnVarNameInTable="columnFIYAT" msprop:Generator_ColumnPropNameInRow="FIYAT" msprop:Generator_ColumnPropNameInTable="FIYATColumn" msprop:Generator_UserColumnName="FIYAT" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
