@@ -888,8 +888,7 @@
             // iKurulus
             // 
             this.iKurulus.Alignment = DevExpress.XtraBars.BarItemLinkAlignment.Right;
-            this.iKurulus.Caption = "Programın Tüm Hakları ESBİ Bilişim ve Telekomünikasyon Hizmetleri San. Tic. Ltd. " +
-    "Şti.’ye Aittir";
+            this.iKurulus.Caption = "Programın Tüm Hakları Cengiz ÖZDEMİR’e Aittir";
             this.iKurulus.Id = 88;
             this.iKurulus.Name = "iKurulus";
             // 

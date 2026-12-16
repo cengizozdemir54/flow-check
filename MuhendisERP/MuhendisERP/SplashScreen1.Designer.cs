@@ -54,7 +54,7 @@
             this.labelControl1.Name = "labelControl1";
             this.labelControl1.Size = new System.Drawing.Size(144, 13);
             this.labelControl1.TabIndex = 6;
-            this.labelControl1.Text = "Copyright ® 2022 - FC Yazılım";
+            this.labelControl1.Text = "Copyright ® 2022 - Cengiz ÖZDEMİR";
             // 
             // labelControl2
             // 

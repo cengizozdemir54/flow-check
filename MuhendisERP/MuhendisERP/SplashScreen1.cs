@@ -14,7 +14,7 @@ namespace MuhendisERP
         public SplashScreen1()
         {
             InitializeComponent();
-            this.labelControl1.Text = "Copyright © 2019-" + DateTime.Now.Year.ToString() + " FC Yazılım";
+            this.labelControl1.Text = "Copyright © 2019-" + DateTime.Now.Year.ToString() + " Cengiz ÖZDEMİR";
         }
 
         #region Overrides
